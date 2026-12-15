@@ -1,0 +1,6 @@
+# Place files you save from Roblox Studio. The code lives in src/, so these stay out of git.
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
